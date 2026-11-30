@@ -5,6 +5,8 @@
 [![Release](https://img.shields.io/badge/Version-v2.56-blue.svg)](https://github.com/crashingtardis/Fanuc-OLP-Checker-Release)
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3.0-blue.svg)](LICENSE.txt)
 
+[![Build and Release](https://github.com/crashingtardis/Fanuc-OLP-Checker/actions/workflows/build-and-release.yml/badge.svg)](https://github.com/crashingtardis/Fanuc-OLP-Checker/actions/workflows/build-and-release.yml)
+
 A high-performance Windows desktop application designed to validate and audit **FANUC robot offline programming (OLP)** packages and simulation download folders (`.LS`, `.CM`, etc.) before deployment to physical equipment.
 
 ---
